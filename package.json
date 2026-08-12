@@ -1,0 +1,9 @@
+{
+  "name": "coloratlasworld-indexing",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-sitemap.mjs"
+  }
+}
